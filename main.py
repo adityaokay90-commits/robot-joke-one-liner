@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """The Robots Moved In: One-Line Joke Contest - entry by @adityaokay90-commits.
 
-The joke: robots quietly taking over everyday life - the vacuum files
-complaints, the kettle holds morning briefings.
+The joke: household robots have quietly taken over everyday life — the
+vacuum now files complaints about the crumbs, and the kettle holds
+morning briefings before it boils.
 """
 
 JOKE = (
